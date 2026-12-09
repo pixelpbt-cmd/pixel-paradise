@@ -81,8 +81,72 @@ header img{filter:drop-shadow(0 0 18px rgba(130,70,255,.6))}
 footer .cr{margin-top:6px;font:700 12px Rajdhani,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 footer .crl{width:150px;height:auto;border-radius:0;mix-blend-mode:screen;margin-top:0}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* MIDNIGHT PURPLE + ELECTRIC BLUE */
+body.mp{--bg1:#090521;--bg2:#150b3d;--pn1:#1d1360;--pn2:#120b3a;--bd:#3d3cc0;--ac:#2f7bff;--onac:#fff;--ac2:#19d3ff;--hot:#19d3ff;--tx:#eef0ff;--mu:#a9b0e6;--bad:#ff4d7a;--in:#0d0828;--glow:rgba(47,123,255,.55);--cut:none;--cuts:none;
+ --neon:#2f7bff;--sun:#19d3ff;--teal:#19d3ff;--line:#3d3cc0;--panel:#1d1360;--bg:#090521;--text:#eef0ff;--muted:#a9b0e6;
+ color:var(--tx);font-family:Poppins,sans-serif;font-weight:500;background:radial-gradient(circle at 15% -5%,rgba(124,58,237,.45),transparent 45%),radial-gradient(circle at 95% 10%,rgba(47,123,255,.35),transparent 40%),linear-gradient(180deg,#090521,#150b3d);background-attachment:fixed}
+body.mp::before{background:none}
+body.mp header,body.mp #nav{display:none!important}
+body.mp h1,body.mp h2,body.mp h3,body.mp .time,body.mp .stat b,body.mp th,body.mp .tt{font-family:'Exo 2',sans-serif!important;font-style:italic;font-weight:800}
+body.mp button,body.mp .tag,body.mp .bill b{font-family:Poppins,sans-serif!important;font-weight:600}
+body.mp .card,body.mp .stat,body.mp button,body.mp .slot,body.mp input,body.mp select,body.mp .note,body.mp .sheet,body.mp .tag{clip-path:none!important;border-radius:14px!important}
+body.mp .card{background:linear-gradient(160deg,rgba(40,27,120,.85),rgba(18,11,58,.92));border:1px solid rgba(90,120,255,.5);box-shadow:0 0 22px rgba(47,123,255,.15)}
+body.mp .card.free{border-color:#19d3ff}body.mp .card.busy{border-color:#7c3aed}body.mp .card.up{border-color:var(--bad)}
+body.mp .time{color:#19d3ff;text-shadow:0 0 14px var(--glow)}
+body.mp button.b{background:linear-gradient(90deg,#7c3aed,#2f7bff);color:#fff;box-shadow:0 0 18px rgba(47,123,255,.45);border:0}
+body.mp button.b.alt{background:linear-gradient(90deg,#2f7bff,#19d3ff);color:#04122b}
+body.mp button.b.red{background:linear-gradient(90deg,#e11d6a,#ff4d7a);color:#fff;box-shadow:none}
+body.mp button.b.ghost,body.mp button.b.ghost2{background:rgba(90,120,255,.15);color:#cfd6ff;box-shadow:none}
+body.mp .slot{background:rgba(90,120,255,.16);color:#cfd6ff;border:1px solid rgba(90,120,255,.35);box-shadow:none}
+body.mp .slot.sel{background:linear-gradient(90deg,#7c3aed,#2f7bff);color:#fff;border-color:transparent}
+body.mp input,body.mp select{background:var(--in);border:1px solid rgba(90,120,255,.5);color:var(--tx);font-family:Poppins,sans-serif}
+body.mp .stat{background:linear-gradient(160deg,rgba(40,27,120,.85),rgba(18,11,58,.92));border:1px solid rgba(90,120,255,.5)}
+body.mp .stat b{color:#19d3ff}
+body.mp .sheet{background:#150b3d}
+body.mp .muted{color:var(--mu)}
+body.mp .stab button,body.mp .sub button{background:rgba(90,120,255,.16);color:#cfd6ff;box-shadow:none;border:0}
+body.mp .stab button.on,body.mp .sub button.on{background:linear-gradient(90deg,#7c3aed,#2f7bff);color:#fff}
+#topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;padding:10px 14px;background:rgba(9,5,33,.88);backdrop-filter:blur(8px);border-bottom:1px solid rgba(90,120,255,.3)}
+#hb{background:transparent!important;box-shadow:none!important;min-height:44px;width:44px;padding:0;display:flex;flex-direction:column;justify-content:center;gap:5px;align-items:center;border:0;cursor:pointer}
+#hb i{display:block;width:24px;height:3px;border-radius:2px;background:#19d3ff}
+.tl{width:38px;height:38px;border-radius:50%}
+.tt{font-size:17px;color:#fff;flex:1}
+.tb{min-height:40px;padding:0 16px;font-size:13px}
+#dim{position:fixed;inset:0;background:rgba(3,2,14,.65);z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
+#dim.open{opacity:1;pointer-events:auto}
+#drawer{position:fixed;top:0;left:0;bottom:0;width:270px;max-width:82vw;z-index:50;transform:translateX(-105%);transition:transform .25s;background:linear-gradient(180deg,#140b46,#0b0724);border-right:1px solid rgba(90,120,255,.45);padding:16px 12px;display:flex;flex-direction:column;gap:6px}
+#drawer.open{transform:none}
+.dh{display:flex;align-items:center;gap:10px;padding:4px 6px 14px;font:italic 800 16px 'Exo 2',sans-serif}
+.dh img{width:44px;height:44px;border-radius:50%}
+.di{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:transparent!important;color:#cfd6ff;border:0;padding:0 14px;min-height:48px;font:600 15px Poppins,sans-serif;cursor:pointer;box-shadow:none!important}
+.di svg{width:20px;height:20px;fill:currentColor;flex:none}
+.di.on{background:linear-gradient(90deg,#7c3aed,#2f7bff)!important;color:#fff}
+.dfoot{margin-top:auto;padding:10px;color:var(--mu);font-size:12px;text-align:center}
+.hero{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:18px}
+.hp{flex:0 0 100%;scroll-snap-align:center;position:relative;aspect-ratio:21/9;border-radius:18px;overflow:hidden;border:1px solid rgba(90,120,255,.5)}
+.hp img{width:100%;height:100%;object-fit:cover;display:block}
+.hcap{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;background:linear-gradient(transparent,rgba(5,3,20,.88));font:italic 800 17px 'Exo 2',sans-serif}
+.nf{margin-top:14px}.nf .ni{border-left:3px solid #2f7bff;padding:8px 12px;margin:8px 0;background:rgba(47,123,255,.1);border-radius:0 12px 12px 0}
+.sh{margin:20px 0 10px}
+.gh{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}
+.gc{flex:0 0 142px;scroll-snap-align:start;position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(90,120,255,.5);aspect-ratio:3/4}
+.gc img{width:100%;height:100%;object-fit:cover;display:block}
+.gn{position:absolute;left:0;right:0;bottom:0;padding:20px 8px 9px;background:linear-gradient(transparent,rgba(5,3,20,.92));font:italic 800 14px 'Exo 2',sans-serif;text-align:center}
+.qb{margin-top:18px;max-width:560px}.qr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:6px}
+.hr{display:flex;gap:8px;align-items:center;margin:8px 0}.hr input{margin:0;flex:1;min-width:0}.hr img{width:64px;height:40px;object-fit:cover;border-radius:8px;flex:none}
+.hr2{display:grid;grid-template-columns:1fr 1fr auto auto;gap:6px;margin:8px 0}.hr2 input{margin:0;min-width:0}
+.rp{display:inline-flex;align-items:center;padding:0 10px;cursor:pointer}.rp input{display:none}
+.chip{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:600}
+.c-p{background:rgba(255,200,60,.18);color:#ffd66b}.c-c{background:rgba(40,220,140,.18);color:#4af0a8}.c-x{background:rgba(255,77,122,.18);color:#ff7a9c}
+@media (max-width:520px){.qr{grid-template-columns:1fr}.hr2{grid-template-columns:1fr 1fr}}
+</style>
 </head>
-<body>
+<body class="mp">
+<div id="topbar"><button id="hb" onclick="toggleDrawer(true)" aria-label="Open menu"><i></i><i></i><i></i></button><img class="tl" src="logo.png" alt="Pixel Paradise"><span class="tt">PIXEL PARADISE</span><button class="b tb" onclick="show('book')">Book now</button></div>
+<div id="dim" onclick="toggleDrawer(false)"></div>
+<aside id="drawer" aria-label="Menu"><div class="dh"><img src="logo.png" alt="Pixel Paradise"><b>PIXEL PARADISE</b></div><div id="dnav"></div><div class="dfoot">Play . Book . Enjoy</div></aside>
 <header><div class="top"><button id="shopbtn" onclick="show('login')">🔒 Shop login</button></div><img alt="Pixel Paradise PlayStation Arena" src="logo.png" onclick="logoTap()"></header>
 <nav id="nav"></nav>
 <main>
@@ -92,6 +156,8 @@ footer .crl{width:150px;height:auto;border-radius:0;mix-blend-mode:screen;margin
 <section id="owner" class="hide"></section>
 <section id="book" class="hide"></section>
 <section id="login" class="hide"></section>
+<section id="chome" class="hide"></section>
+<section id="mybk" class="hide"></section>
 </main>
 <footer><div class="ll"><a onclick="showLegal('privacy')">Privacy Policy</a>·<a onclick="showLegal('terms')">Terms and Conditions</a>·<a onclick="showLegal('refund')">Cancellation and Refund</a>·<a onclick="showLegal('cookies')">Cookie Policy</a>·<a onclick="showLegal('contact')">Contact and Grievance</a></div><div class="cr">Created by</div><img class="crl" src="company-logo.jpg" alt="Modern Web Solutions"></footer>
 <div id="legal" class="modal hide" onclick="if(event.target===this)closeLegal()"><div class="sheet"><button class="x" onclick="closeLegal()">Close ✕</button><div id="lgBody"></div></div></div>
@@ -464,7 +530,7 @@ async function changePw(){
   ['pw_o','pw_n','pw_c'].forEach(i=>{$(i).value=''});
   m.textContent='Password changed. Use the new passcode the next time you log in.';
 }
-const OPAGES=['Earnings','Monthly','Daily','Customers','Bookings','Timer & Posters','Credit List','Change Password'];
+const OPAGES=['Earnings','Monthly','Daily','Customers','Bookings','Timer & Posters','Credit List','Change Password','Home Page'];
 async function ensureData(force){if(force||loadedDays<400||Date.now()-loadedAt>30000)await loadSessions(400)}
 const sumL=(l,m)=>l.filter(s=>!m||s.pay_mode===m).reduce((a,s)=>a+Number(s.amount),0);
 function group(f){const m={};sessions.forEach(s=>{const k=f(s),x=m[k]=m[k]||{n:0,c:0,u:0,k:0};x.n++;if(s.pay_mode==='UPI')x.u+=Number(s.amount);else if(s.pay_mode==='Credit')x.k+=Number(s.amount);else x.c+=Number(s.amount)});return m}
@@ -557,9 +623,10 @@ async function renderOwner(){
   if(opage===5)await loadBookings();
   if(opage===6)await loadAnn();
   if(opage===7)await loadCredits();
+  if(opage===9)await loadHome();
   if(view!=='owner')return;
   const nav='<div class="subnav">'+OPAGES.map((p,i)=>`<button class="slot ${opage===i+1?'sel':''}" onclick="opage=${i+1};renderOwner()">${i+1}. ${p}</button>`).join('')+'</div>';
-  $('owner').innerHTML=nav+'<div class="muted" style="font-size:11px;margin:-4px 0 8px">Version: direct owner login (26 Nov)</div>'+[pgEarn,pgMonth,pgDay,pgCust,pgBook,pgAnn,pgCredit,pgPass][opage-1]();
+  $('owner').innerHTML=nav+'<div class="muted" style="font-size:11px;margin:-4px 0 8px">Version: midnight home (7 Dec)</div>'+[pgEarn,pgMonth,pgDay,pgCust,pgBook,pgAnn,pgCredit,pgPass,pgHome][opage-1]();
   if(opage===4)renderHist();
 }
 async function delSel(kind){
@@ -633,8 +700,7 @@ function drawBook(){
     <label class="muted">Pick a one-hour slot</label>
     <div class="slots">${slots.map(h=>`<button class="slot ${B.slot===h?'sel':''}" ${taken(h)||past(h)?'disabled':''} onclick="B.slot=${h};drawBook()">${h>12?h-12:h}${h>=12?' PM':' AM'}</button>`).join('')}</div>
     <input id="bn" maxlength="60" placeholder="Your name"><input id="bp" maxlength="20" type="tel" placeholder="Phone number">
-    <label class="chk"><input type="checkbox" id="bc">I agree to the <a onclick="showLegal('terms')">Terms</a> and <a onclick="showLegal('privacy')">Privacy Policy</a>. I am 18 or older, or I am booking with my parent or guardian.</label><button class="b" onclick="confirmB()">Confirm booking</button><div id="bm" class="muted" style="margin-top:8px"></div></div>
-    <div class="card" style="margin-top:12px"><h3 style="font-size:15px">Check my booking status</h3><input id="sp" type="tel" maxlength="20" placeholder="Your phone number"><button class="b alt" onclick="checkStatus()">Check status</button><div id="sm" class="muted" style="margin-top:8px"></div></div>`;
+    <label class="chk"><input type="checkbox" id="bc">I agree to the <a onclick="showLegal('terms')">Terms</a> and <a onclick="showLegal('privacy')">Privacy Policy</a>. I am 18 or older, or I am booking with my parent or guardian.</label><button class="b" onclick="confirmB()">Confirm booking</button><div id="bm" class="muted" style="margin-top:8px"></div></div>`;
 }
 async function checkStatus(){
   const p=$('sp').value;
@@ -667,24 +733,24 @@ function closeLegal(){$('legal').classList.add('hide')}
 /* ---------- login and navigation ---------- */
 let taps=0,tapT=0;
 function logoTap(){const n=Date.now();taps=(n-tapT<2500)?taps+1:1;tapT=n;if(taps>=5){taps=0;if(!role)show('login')}}
-function renderNav(v){
-  $('nav').innerHTML=role?[['shop','Shop panel'],['owner','Owner panel']].map(x=>`<button class="${x[0]===v?'on':''}" onclick="go('${x[0]}')">${x[1]}</button>`).join('')+'<button onclick="logout()">Logout</button>':'';
-}
+function renderNav(v){newNav(v)}
 function show(v){
   if(!role&&['home','shop','owner','ownerlogin'].includes(v))v='login';
   if(role&&v==='login')v='home';
   if(v==='owner'&&role!=='owner')v='ownerlogin';
   if(v==='ownerlogin'&&role==='owner')v='owner';
   view=v;
-  const sec={login:'login',home:'login',ownerlogin:'login',shop:'staff',owner:'owner',book:'book'}[v];
-  ['staff','owner','book','login'].forEach(x=>$(x).classList.toggle('hide',x!==sec));
-  $('ann').classList.toggle('hide',v!=='book');if(v==='book')renderAnn();
+  const sec={login:'login',home:'login',ownerlogin:'login',shop:'staff',owner:'owner',book:'book',chome:'chome',mybk:'mybk'}[v];
+  ['staff','owner','book','login','chome','mybk'].forEach(x=>$(x).classList.toggle('hide',x!==sec));
+  $('ann').classList.add('hide');
   if(v==='login')renderLogin();
   if(v==='home')renderHome();
   if(v==='ownerlogin')renderOwnerLogin();
   if(v==='shop')renderStaff();
   if(v==='owner')renderOwner();
   if(v==='book')renderBook();
+  if(v==='chome')renderChome();
+  if(v==='mybk')renderMy();
   renderNav(v);
   $('shopbtn').classList.toggle('hide',!!role||v!=='book');
 }
@@ -701,7 +767,7 @@ function renderLogin(){
   ${shop?`<select id="le"><option value="">Select shop</option><option value="pixelparadise">Pixel Paradise</option></select>`:`<input id="le" type="text" placeholder="Owner name" autocomplete="off" autocapitalize="none">`}
   ${PASSIN} onkeydown="if(event.key==='Enter')${shop?'doLogin()':'doOwnerDirect()'}">
   <button class="b" onclick="${shop?'doLogin()':'doOwnerDirect()'}">${shop?'Login':'Open Owner panel'}</button><div id="lm" class="muted" style="margin-top:8px"></div>
-  <button class="b ghost2" onclick="show('book')">Back to booking</button></div>`;
+  <button class="b ghost2" onclick="show('chome')">Back to home</button></div>`;
 }
 async function doOwnerDirect(){
   const name=$('le').value.trim().toLowerCase().replace(/[^a-z0-9]/g,''),code=$('lp').value;
@@ -757,7 +823,7 @@ async function leaveOwner(){
   await logout();
 }
 async function listen(){await sb.removeAllChannels();sb.channel('sess').on('postgres_changes',{event:'*',schema:'public',table:'sessions'},()=>refresh()).subscribe()}
-async function logout(){await sb.removeAllChannels();await sb.auth.signOut();role=null;shopCred=null;ownerCred=null;ownerDirect=false;sessions=[];show('book')}
+async function logout(){await sb.removeAllChannels();await sb.auth.signOut();role=null;shopCred=null;ownerCred=null;ownerDirect=false;sessions=[];show('chome')}
 window.addEventListener('hashchange',()=>{if(location.hash==='#owner'&&!role){lmode='owner';show('login')}else if(location.hash==='#shop'&&!role){lmode='shop';show('login')}});
 (async function init(){
   if(String(SUPABASE_URL).startsWith('PASTE')||String(SUPABASE_KEY).startsWith('PASTE'))$('cfg').classList.remove('hide');
@@ -770,9 +836,71 @@ window.addEventListener('hashchange',()=>{if(location.hash==='#owner'&&!role){lm
       if(role==='shop'){await loadSessions();listen();show('home');return}
     }
   }catch(e){}
-  show(location.hash==='#shop'?'login':'book');
+  show(location.hash==='#shop'?'login':'chome');
 })();
 </script>
 
+<script>
+/* ===== NEW: drawer menu, Home page, My bookings, Home page editor ===== */
+const IC={home:'<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>',cal:'<path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2zM5 10h14v10H5z"/>',list:'<path d="M4 5h16v3H4zm0 5.5h16v3H4zM4 16h16v3H4z"/>',user:'<path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5z"/>',key:'<path d="M14 2a6 6 0 0 0-5.7 8L2 16.3V22h5.7v-3H10v-2.3h2.3l1.7-1.7A6 6 0 1 0 14 2zm2 4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/>',out:'<path d="M10 3H4v18h6v-2H6V5h4zm4 4l-1.4 1.4 2.6 2.6H8v2h7.2l-2.6 2.6L14 17l5-5z"/>'};
+function toggleDrawer(o){$('drawer').classList.toggle('open',o);$('dim').classList.toggle('open',o)}
+function newNav(v){
+  const it=[['Home','chome',"show('chome')",'home'],['Book Session','book',"show('book')",'cal'],['My Bookings','mybk',"show('mybk')",'list']];
+  if(!role)it.push(['Shop Login','login-shop',"lmode='shop';show('login')",'user'],['Owner Login','login-owner',"lmode='owner';show('login')",'key']);
+  else it.push(['Shop panel','shop',"go('shop')",'user'],['Owner panel','owner',"go('owner')",'key'],['Logout','x',"logout()",'out']);
+  const cur=v==='login'?(lmode==='owner'?'login-owner':'login-shop'):v==='ownerlogin'?'owner':v;
+  $('dnav').innerHTML=it.map(i=>`<button class="di ${i[1]===cur?'on':''}" onclick="${i[2]};toggleDrawer(false)"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[i[3]]}</svg>${i[0]}</button>`).join('');
+}
+let HP=[],HN=[],HG=[];
+async function loadHome(){
+  await loadAnn();HP=POSTERS;
+  try{const b=await sb.from('notices').select('*').order('id',{ascending:false});HN=b.data||[];
+  const c=await sb.from('game_photos').select('*').order('id');HG=c.data||[]}catch(e){}
+}
+async function renderChome(){
+  await loadHome();if(view!=='chome')return;
+  const ps=HP.filter(p=>p.active!==false),ns=HN.filter(n=>n.active!==false);
+  const days=[0,1,2].map(istDay),lab=['Today','Tomorrow','Day after'];
+  const A=ANN||ANN_DEF;
+  const timer=A.timer_on&&A.target_at?`<div class="card annc" style="margin-bottom:12px"><h2>${esc(A.title||'')}</h2><div id="cd" class="cd"></div><div class="muted">${esc(A.subtitle||'')}</div></div>`:'';
+  $('chome').innerHTML=`${timer}${ps.length?`<div class="hero" id="hero">${ps.map(p=>`<div class="hp"><img alt="${esc(p.caption||'Offer poster')}" src="${p.image}">${p.caption?`<div class="hcap">${esc(p.caption)}</div>`:''}</div>`).join('')}</div>`:''}
+  ${ns.length?`<div class="card nf"><h3>Notifications</h3>${ns.slice(0,6).map(n=>`<div class="ni"><b>${esc(n.title)}</b><div class="muted">${esc(n.body||'')}</div></div>`).join('')}</div>`:''}
+  ${HG.length?`<h3 class="sh">Our games</h3><div class="gh">${HG.map(g=>`<div class="gc"><img alt="${esc(g.name)}" src="${g.image}"><div class="gn">${esc(g.name)}</div></div>`).join('')}</div>`:''}
+  <div class="card qb"><h3>Book your slot</h3><div class="qr"><select id="q_g" aria-label="Game">${['PS5','PS4','Car Simulator','Meta Quest VR'].map(t=>`<option>${t}</option>`).join('')}</select><select id="q_d" aria-label="Day">${days.map((d,i)=>`<option value="${d}">${lab[i]}</option>`).join('')}</select><select id="q_t" aria-label="Time"><option value="">Pick time later</option>${Array.from({length:14},(_,i)=>i+10).map(h=>`<option value="${h}">${h>12?h-12:h} ${h>=12?'PM':'AM'}</option>`).join('')}</select></div><button class="b" onclick="quickBook()">Book now</button></div>`;
+  tickAnn();
+}
+setInterval(()=>{const h=$('hero');if(h&&view==='chome'&&h.children&&h.children.length>1){const w=h.clientWidth;h.scrollTo({left:((Math.round(h.scrollLeft/w)+1)%h.children.length)*w,behavior:'smooth'})}},5000);
+function quickBook(){
+  B.type=$('q_g').value;B.pl='single';B.date=$('q_d').value;const t=$('q_t').value;B.slot=t?+t:null;
+  if(B.slot!==null&&B.date===istDay(0)&&B.slot<istHour())B.slot=null;
+  show('book');
+}
+function renderMy(){
+  $('mybk').innerHTML=`<div class="card"><h2 style="font-size:20px;margin-bottom:6px">My bookings</h2><p class="muted" style="margin:0 0 8px">Enter the phone number you booked with.</p><input id="mp" type="tel" maxlength="20" placeholder="Phone number"><button class="b" onclick="checkMy()">Show my bookings</button><div id="mr" style="margin-top:12px"></div></div>`;
+}
+async function checkMy(){
+  const p=$('mp').value;
+  if(p.replace(/\D/g,'').length<10){$('mr').textContent='Enter your 10 digit phone number.';return}
+  const {data,error}=await sb.rpc('my_bookings',{p});
+  if(error||!data||!data.length){$('mr').textContent='No upcoming booking found for this number.';return}
+  const L={pending:['c-p','Waiting for confirmation'],confirmed:['c-c','Confirmed'],cancelled:['c-x','Not available, please book again']};
+  $('mr').innerHTML=data.map(b=>{const sl=(b.slot>12?b.slot-12:b.slot)+(b.slot>=12?' PM':' AM'),l=L[b.status]||['c-p',b.status];return `<div class="card" style="margin-top:8px"><b>${b.date} . ${sl}</b> . ${esc(b.type)}<br><span class="chip ${l[0]}">${l[1]}</span></div>`}).join('');
+}
+async function imgData(file,maxW){return new Promise(res=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,maxW/im.width),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);res(c.toDataURL('image/jpeg',.75))};im.src=r.result};r.readAsDataURL(file)})}
+async function afterHome(){await loadHome();if(view==='owner')await renderOwner()}
+async function hpUpd(t,id,patch){const {error}=await sb.from(t).update(patch).eq('id',id);if(error)alert('Could not save: '+error.message);await afterHome()}
+async function hpDel(t,id){if(!confirm('Delete this?'))return;await sb.from(t).delete().eq('id',id);await afterHome()}
+async function hpAddPoster(i){const f=i.files[0];if(!f)return;await sb.from('posters').insert({image:await imgData(f,1000),caption:'',active:true});await afterHome()}
+async function hpAddNotice(){const t=$('nn_t').value.trim();if(!t){alert('Type a title first.');return}await sb.from('notices').insert({title:t,body:$('nn_b').value.trim(),active:true});await afterHome()}
+async function hpAddGame(){const n=$('ng_n').value.trim(),f=$('ng_f').files[0];if(!n||!f){alert('Type the game name and choose a photo.');return}await sb.from('game_photos').insert({name:n,image:await imgData(f,500)});await afterHome()}
+async function hpPhoto(id,i){const f=i.files[0];if(!f)return;await hpUpd('game_photos',id,{image:await imgData(f,500)})}
+function pgHome(){
+  const tg=(t,id,on)=>`<button class="slot" onclick="hpUpd('${t}',${id},{active:${!on}})">${on?'Hide':'Show'}</button>`;
+  return `<div class="note">This page controls what customers see on the Home page. Changes show straight away.</div>
+  <div class="card" style="margin-bottom:12px"><h3>Poster promotions</h3>${HP.map(p=>`<div class="hr"><img alt="" src="${p.image}"><input aria-label="Caption" value="${esc(p.caption||'')}" placeholder="Caption (optional)" onchange="hpUpd('posters',${p.id},{caption:this.value})">${tg('posters',p.id,p.active!==false)}<button class="slot" onclick="hpDel('posters',${p.id})">Delete</button></div>`).join('')||'<div class="muted">No posters yet.</div>'}<label class="muted">Add a poster photo</label><input type="file" accept="image/*" onchange="hpAddPoster(this)"></div>
+  <div class="card" style="margin-bottom:12px"><h3>Notifications</h3>${HN.map(n=>`<div class="hr2"><input aria-label="Title" value="${esc(n.title)}" onchange="hpUpd('notices',${n.id},{title:this.value})"><input aria-label="Message" value="${esc(n.body||'')}" onchange="hpUpd('notices',${n.id},{body:this.value})">${tg('notices',n.id,n.active!==false)}<button class="slot" onclick="hpDel('notices',${n.id})">Delete</button></div>`).join('')||'<div class="muted">No notifications yet.</div>'}<input id="nn_t" placeholder="New notification title"><input id="nn_b" placeholder="Message"><button class="b" onclick="hpAddNotice()">Add notification</button></div>
+  <div class="card"><h3>Games photos</h3>${HG.map(g=>`<div class="hr"><img alt="" src="${g.image}"><input aria-label="Game name" value="${esc(g.name)}" onchange="hpUpd('game_photos',${g.id},{name:this.value})"><label class="slot rp">Change photo<input type="file" accept="image/*" onchange="hpPhoto(${g.id},this)"></label><button class="slot" onclick="hpDel('game_photos',${g.id})">Delete</button></div>`).join('')||'<div class="muted">No games yet.</div>'}<input id="ng_n" placeholder="Game name"><input id="ng_f" type="file" accept="image/*"><button class="b" onclick="hpAddGame()">Add game</button></div>`;
+}
+</script>
 </body>
 </html>
